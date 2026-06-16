@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Security Vault</string>
+    <string name="shake_instruction">Shake phone 5 times to activate panic mode</string>
+    <string name="enter_pin">Enter PIN</string>
+    <string name="setup_pin_message">Set up your 4-digit PIN for secure access</string>
+    <string name="enter_new_pin">Enter new PIN</string>
+    <string name="confirm_new_pin">Confirm new PIN</string>
+    <string name="set_pin">Set PIN</string>
+    <string name="enter_pin_hint">Enter 4-digit PIN</string>
+    <string name="unlock">Unlock</string>
+    <string name="use_biometric">Use Biometric</string>
+    <string name="real_vault">Real Vault</string>
+    <string name="welcome_message">Welcome to your secure vault</string>
+    <string name="photos">Photos</string>
+    <string name="videos">Videos</string>
+    <string name="files">Files</string>
+    <string name="view_encrypted_photos">View Encrypted Photos</string>
+    <string name="view_encrypted_videos">View Encrypted Videos</string>
+    <string name="view_encrypted_files">View Encrypted Files</string>
+    <string name="shake_warning">Shake phone 5 times to re-activate panic mode</string>
+    <string name="app_logo">App Logo</string>
+    <string name="lock_icon">Lock Icon</string>
+    <string name="battery_icon">Battery Icon</string>
+    <string name="phone_icon">Phone Icon</string>
+    <string name="gallery_icon">Gallery Icon</string>
+    <string name="messages_icon">Messages Icon</string>
+    <string name="camera_icon">Camera Icon</string>
+    <string name="notes_icon">Notes Icon</string>
+    <string name="app_icon_desc">App Icon</string>
+    <string name="app_name_placeholder">App Name</string>
+    <string name="title_home">title</string>
+    <string name="title_dashboard">des</string>
+    <string name="title_notifications">notification</string>
+    <string name="app_title">SecureSheild</string>
+
+    <item name="welcome_text" type="id" />
+</resources>

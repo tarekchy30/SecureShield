@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "772226578602",
+    "project_id": "shield-5d624",
+    "storage_bucket": "shield-5d624.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:772226578602:android:9c7973d70d8befc64cf8d3",
+        "android_client_info": {
+          "package_name": "com.sadcoding.secureshield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMLjzKF3OcIwMUuj0OoD3LH0YeMANz73Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
